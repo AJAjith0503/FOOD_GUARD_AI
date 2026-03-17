@@ -1,0 +1,85 @@
+﻿Resolving dependencies...
+Downloading packages...
+  archive 4.0.7 (4.0.9 available)
+  camera 0.10.6 (0.11.4 available)
+  camera_android 0.10.10+14 (0.10.10+15 available)
+  camera_avfoundation 0.9.22+9 (0.10.0+2 available)
+  characters 1.4.0 (1.4.1 available)
+  ffi 2.1.5 (2.2.0 available)
+  firebase_analytics 12.1.1 (12.1.2 available)
+  flutter_launcher_icons 0.13.1 (0.14.4 available)
+  google_fonts 6.3.3 (8.0.2 available)
+  google_mlkit_commons 0.9.0 (0.11.1 available)
+  google_mlkit_image_labeling 0.13.0 (0.14.2 available)
+  google_sign_in 6.3.0 (7.2.0 available)
+  google_sign_in_android 6.2.1 (7.2.9 available)
+  google_sign_in_ios 5.9.0 (6.3.0 available)
+  google_sign_in_platform_interface 2.5.0 (3.1.0 available)
+  google_sign_in_web 0.12.4+4 (1.1.2 available)
+  hooks 1.0.0 (1.0.1 available)
+  image 4.7.2 (4.8.0 available)
+  json_annotation 4.10.0 (4.11.0 available)
+  matcher 0.12.17 (0.12.18 available)
+  material_color_utilities 0.11.1 (0.13.0 available)
+  meta 1.17.0 (1.18.1 available)
+  objective_c 9.2.5 (9.3.0 available)
+  permission_handler 11.4.0 (12.0.1 available)
+  permission_handler_android 12.1.0 (13.0.1 available)
+  petitparser 7.0.1 (7.0.2 available)
+  posix 6.0.3 (6.5.0 available)
+  source_span 1.10.1 (1.10.2 available)
+  test_api 0.7.7 (0.7.9 available)
+  tflite_flutter 0.11.0 (0.12.1 available)
+Got dependencies!
+30 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing food_guard_ai_3...                                    
+
+warning - The value of the local variable 'expiryDate' isn't used - lib\screens\result_screen.dart:49:13 - unused_local_variable
+  error - The method '_buildPackedInfo' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:339:19 - undefined_method
+  error - The method 'HatchPainter' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:522:34 - undefined_method
+  error - The method 'DotPainter' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:523:46 - undefined_method
+warning - Dead code - lib\screens\result_screen.dart:596:3 - dead_code
+   info - The local variable '_buildPackedInfo' starts with an underscore - lib\screens\result_screen.dart:596:10 - no_leading_underscores_for_local_identifiers
+warning - The declaration '_buildPackedInfo' isn't referenced - lib\screens\result_screen.dart:596:10 - unused_element
+  error - Classes can't be declared inside other classes - lib\screens\result_screen.dart:677:1 - class_in_class
+  error - Expected a class member - lib\screens\result_screen.dart:677:20 - expected_class_member
+   info - Missing type annotation - lib\screens\result_screen.dart:677:28 - strict_top_level_inference
+   info - The variable name 'CustomPainter' isn't a lowerCamelCase identifier - lib\screens\result_screen.dart:677:28 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\screens\result_screen.dart:677:28 - missing_method_parameters
+  error - The method 'HatchPainter' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:679:3 - undefined_method
+   info - 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required - lib\screens\result_screen.dart:679:17 - deprecated_member_use
+  error - Expected to find ',' - lib\screens\result_screen.dart:679:26 - expected_token
+  error - The getter 'color' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:679:31 - undefined_getter
+warning - The declaration 'paint' isn't referenced - lib\screens\result_screen.dart:682:8 - unused_element
+  error - The final variable 'color' can't be read because it's potentially unassigned at this point - lib\screens\result_screen.dart:684:17 - read_potentially_unassigned_final
+warning - The declaration 'shouldRepaint' isn't referenced - lib\screens\result_screen.dart:692:8 - unused_element
+  error - The 'covariant' keyword can only be used for parameters in instance methods or before non-final instance fields - lib\screens\result_screen.dart:692:22 - invalid_use_of_covariant
+  error - CustomPainter isn't a type - lib\screens\result_screen.dart:692:32 - not_a_type
+  error - Classes can't be declared inside other classes - lib\screens\result_screen.dart:695:1 - class_in_class
+  error - Expected a class member - lib\screens\result_screen.dart:695:18 - expected_class_member
+   info - Missing type annotation - lib\screens\result_screen.dart:695:26 - strict_top_level_inference
+   info - The variable name 'CustomPainter' isn't a lowerCamelCase identifier - lib\screens\result_screen.dart:695:26 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\screens\result_screen.dart:695:26 - missing_method_parameters
+  error - The name 'CustomPainter' is already defined - lib\screens\result_screen.dart:695:26 - duplicate_definition
+  error - The method 'DotPainter' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:697:3 - undefined_method
+   info - 'required' is deprecated and shouldn't be used. In Dart 2.12 and later, use the built-in `required` keyword to mark a named parameter as required - lib\screens\result_screen.dart:697:15 - deprecated_member_use
+  error - Expected to find ',' - lib\screens\result_screen.dart:697:24 - expected_token
+  error - The getter 'color' isn't defined for the type '_ResultScreenState' - lib\screens\result_screen.dart:697:29 - undefined_getter
+warning - The declaration 'paint' isn't referenced - lib\screens\result_screen.dart:700:8 - unused_element
+  error - The final variable 'color' can't be read because it's potentially unassigned at this point - lib\screens\result_screen.dart:702:17 - read_potentially_unassigned_final
+warning - The declaration 'shouldRepaint' isn't referenced - lib\screens\result_screen.dart:713:8 - unused_element
+  error - The 'covariant' keyword can only be used for parameters in instance methods or before non-final instance fields - lib\screens\result_screen.dart:713:22 - invalid_use_of_covariant
+  error - CustomPainter isn't a type - lib\screens\result_screen.dart:713:32 - not_a_type
+  error - Expected to find '}' - lib\screens\result_screen.dart:715:1 - expected_token
+warning - Unused import: 'main_menu_screen.dart' - lib\screens\scan_screen.dart:7:8 - unused_import
+warning - The value of the local variable 'navigator' isn't used - lib\screens\scan_screen.dart:41:11 - unused_local_variable
+  error - The method 'ResultScreen' isn't defined for the type '_ScanScreenState' - lib\screens\scan_screen.dart:110:33 - undefined_method
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\expiry_model_service.dart:2:8 - unnecessary_import
+warning - Unused import: 'package:flutter/services.dart' - lib\services\expiry_model_service.dart:4:8 - unused_import
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\model_service.dart:2:8 - unnecessary_import
+   info - Statements in an if should be enclosed in a block - lib\services\model_service.dart:57:20 - curly_braces_in_flow_control_structures
+   info - Unnecessary braces in a string interpolation - lib\services\model_service.dart:130:29 - unnecessary_brace_in_string_interps
+   info - The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/widgets.dart' - lib\services\voice_service.dart:1:8 - unnecessary_import
+warning - The value of the local variable 'action' isn't used - lib\services\voice_service.dart:129:18 - unused_local_variable
+

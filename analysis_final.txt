@@ -1,0 +1,7 @@
+﻿Analyzing food_guard_ai_3...                                    
+
+   info - The imported package 'flutter_screenutil' isn't a dependency of the importing package - lib\screens\scan_screen.dart:4:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:flutter_screenutil/flutter_screenutil.dart' - lib\screens\scan_screen.dart:4:8 - uri_does_not_exist
+  error - The getter 'r' isn't defined for the type 'int' - lib\screens\scan_screen.dart:379:56 - undefined_getter
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\expiry_model_service.dart:2:8 - unnecessary_import
+

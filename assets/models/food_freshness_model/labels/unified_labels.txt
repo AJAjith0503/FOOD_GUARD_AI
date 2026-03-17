@@ -1,0 +1,16 @@
+FreshApple
+RottenApple
+FreshBanana
+RottenBanana
+FreshOrange
+RottenOrange
+FreshPotato
+RottenPotato
+FreshCarrot
+RottenCarrot
+FreshCucumber
+RottenCucumber
+FreshPepper
+RottenPepper
+FreshTomato
+RottenTomato

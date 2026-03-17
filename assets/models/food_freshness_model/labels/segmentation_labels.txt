@@ -1,0 +1,3 @@
+food
+mold
+dark_spot

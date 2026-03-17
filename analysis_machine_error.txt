@@ -1,0 +1,6 @@
+﻿
+  error - The getter 'r' isn't defined for the type 'int' - lib\screens\scan_screen.dart:378:56 - undefined_getter
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\services\expiry_model_service.dart:2:8 - unnecessary_import
+warning - The value of the local variable 'roiInputImage' isn't used - lib\services\expiry_model_service.dart:198:15 - unused_local_variable
+  error - The method 'Size' isn't defined for the type 'ExpiryModelService' - lib\services\expiry_model_service.dart:201:19 - undefined_method
+

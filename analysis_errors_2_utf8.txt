@@ -1,0 +1,7 @@
+﻿Analyzing food_guard_ai_3...                                    
+
+   info - Unnecessary escape in string literal - lib\screens\voice_account_screen.dart:226:99 - unnecessary_string_escapes
+   info - Unnecessary escape in string literal - lib\screens\voice_account_screen.dart:226:102 - unnecessary_string_escapes
+   info - Unnecessary escape in string literal - lib\screens\voice_account_screen.dart:226:128 - unnecessary_string_escapes
+   info - Unnecessary escape in string literal - lib\screens\voice_account_screen.dart:226:131 - unnecessary_string_escapes
+

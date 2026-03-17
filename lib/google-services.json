@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "940955700153",
+    "project_id": "foodguardai-52187",
+    "storage_bucket": "foodguardai-52187.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940955700153:android:e586981d2c6a16662fc468",
+        "android_client_info": {
+          "package_name": "com.example.food_guard_ai_3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "940955700153-lu0fj9ng3f5ce6h0b0e7vli15vf3m1bl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.food_guard_ai_3",
+            "certificate_hash": "5cb8776929cb788e08afc41ac5b8e09b405c9baa"
+          }
+        },
+        {
+          "client_id": "940955700153-q7smkoh8830l68hqqn6e1dmoualfiri4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFT0sYHbgFxzCbA_YII1sW3Vpt_iko7UY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "940955700153-q7smkoh8830l68hqqn6e1dmoualfiri4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "940955700153-n2lhpono4opb2fvclmkbravuthv6atjp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.foodGuardAi3"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+﻿Analyzing food_guard_ai_3...                                    
+
+  error - Undefined class 'Image' - lib\screens\scan_screen.dart:155:15 - undefined_class
+  error - Undefined class 'Image' - lib\screens\scan_screen.dart:194:3 - undefined_class
+  error - Undefined name 'img' - lib\screens\scan_screen.dart:204:26 - undefined_identifier
+  error - Undefined name 'img' - lib\screens\scan_screen.dart:226:16 - undefined_identifier
+  error - Undefined name 'img' - lib\screens\scan_screen.dart:230:19 - undefined_identifier
+  error - Undefined name 'img' - lib\screens\scan_screen.dart:232:18 - undefined_identifier
+
